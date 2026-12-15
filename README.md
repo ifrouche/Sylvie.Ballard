@@ -40,7 +40,7 @@
 
 # 
 
-# URL du site : \[https://ifrouche.github.io/Sylvie-BALLARD/](https://ifrouche.github.io/Sylvie-BALLARD/)
+# URL du site : \[https://ifrouche.github.io/Sylvie.Ballard/](https://ifrouche.github.io/Sylvie.Ballard/)
 
 # 
 
