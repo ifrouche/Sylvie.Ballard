@@ -39,7 +39,7 @@
 .lightbox-status{display:block;margin-top:.35rem;color:#d8b697;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}.lightbox-info{max-width:min(440px,45vw)}.lightbox-bottom #large-mail[hidden]{display:none}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.is-visible{opacity:1;transform:none}
 @media(max-width:900px){.atelier-grid{grid-template-columns:1fr 1fr}.news-inner{align-items:flex-start;flex-direction:column}}
-@media(max-width:680px){.atelier-grid{width:min(100% - 40px,var(--max));grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1rem;align-items:start}.atelier-visual{max-width:100%}.atelier-points{grid-template-columns:1fr}.news-inner{width:min(100% - 40px,var(--max))}.lightbox-info{max-width:100%;order:-1;width:100%}.lightbox-bottom{gap:.65rem}.lightbox-bottom #large-mail{width:100%;padding:.5rem}}
+@media(max-width:680px){.atelier-grid{width:min(100% - 40px,var(--max));grid-template-columns:1fr}.atelier-visual{max-width:520px}.atelier-points{grid-template-columns:1fr}.news-inner{width:min(100% - 40px,var(--max))}.lightbox-info{max-width:100%;order:-1;width:100%}.lightbox-bottom{gap:.65rem}.lightbox-bottom #large-mail{width:100%;padding:.5rem}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 
 
@@ -52,16 +52,12 @@
 .career-section{padding:clamp(4rem,7vw,6.5rem) 0;background:var(--sage)}
 .career-inner{width:min(var(--max),calc(100% - 64px));margin:auto}
 .career-inner>h2{margin:0;font:400 clamp(2.5rem,5vw,4.2rem)/1.08 var(--serif);letter-spacing:-.03em}
-.career-columns{display:grid;grid-template-columns:1.4fr .6fr;gap:clamp(2rem,7vw,7rem);margin-top:2.5rem}
+.career-columns{display:grid;grid-template-columns:1fr;gap:clamp(2rem,7vw,7rem);margin-top:2.5rem}
 .career-columns h3{margin:0;font:500 1.55rem var(--serif);color:var(--forest)}
 .career-list li{grid-template-columns:130px 1fr;padding-bottom:.9rem;border-bottom:1px solid var(--line)}
-.career-contact{padding:1.5rem;background:var(--paper-light);align-self:start}
-.career-contact p{margin:.8rem 0;color:#435247;font-size:.82rem;overflow-wrap:anywhere}
-.career-contact a{color:var(--forest);text-underline-offset:3px}
 @media(max-width:680px){.career-inner{width:min(100% - 40px,var(--max))}.career-columns{grid-template-columns:1fr}.exhibition-list li,.career-list li{grid-template-columns:1fr;gap:.15rem}.artist-photo{width:min(100%,280px);max-height:360px}.atelier-visual img{width:min(100%,280px);max-height:360px}}
-@media(max-width:680px){.atelier-visual{padding:0 .6rem .6rem 0}.atelier-visual img{width:100%;max-height:300px}.atelier-copy h2{font-size:clamp(1.45rem,7vw,2.3rem);letter-spacing:-.02em;overflow-wrap:anywhere}.atelier-copy>p:not(.eyebrow){font-size:.76rem;line-height:1.65}.atelier-copy .eyebrow{font-size:.6rem}.atelier-copy .btn{width:100%;text-align:center}}
 
-.footer-legal a{color:#e1e8dd}.legal-note{padding:1.5rem 0;background:#263b2d;color:#dce4d9}.legal-inner{width:min(var(--max),calc(100% - 64px));margin:auto}.legal-inner h3{margin:0 0 .7rem;font:500 1.2rem var(--serif);color:#fff}.legal-inner p{font-size:.76rem;line-height:1.65;color:#dce4d9}.legal-inner a{color:#fff;text-underline-offset:3px}
+.footer-legal a{color:#e1e8dd}.legal-note{display:none;padding:1.5rem 0;background:#263b2d;color:#dce4d9}.legal-note:target{display:block}.legal-inner{width:min(var(--max),calc(100% - 64px));margin:auto}.legal-inner h3{margin:0 0 .7rem;font:500 1.2rem var(--serif);color:#fff}.legal-inner p{font-size:.76rem;line-height:1.65;color:#dce4d9}.legal-inner a{color:#fff;text-underline-offset:3px}
 html,body{max-width:100%;overflow-x:hidden}.nav ul a,.menu,.lightbox button,.news-links a{min-height:44px}.work-caption h3,.section-heading h2,.career-inner>h2{overflow-wrap:anywhere}.lightbox button{min-width:44px;min-height:44px}
 @media(max-width:680px){.hero h1{font-size:clamp(3.2rem,14vw,5.2rem);line-height:.98;overflow-wrap:anywhere}.hero{padding-top:2.8rem}.section-heading h2,.artist-copy h2,.contact-copy h2,.career-inner>h2{font-size:clamp(2.25rem,10vw,3.3rem)}.exhibition-list li,.career-list li{grid-template-columns:1fr;gap:.15rem}.career-columns{grid-template-columns:1fr}.contact-form .btn{width:100%}.lightbox{padding:.65rem}.lightbox-bottom{gap:.5rem}.lightbox-info strong{font-size:1.25rem}}
 @media(max-width:390px){.brand strong{font-size:1.3rem}.menu{padding:.45rem .65rem}.hero h1{font-size:clamp(2.9rem,13.5vw,4.2rem)}}
@@ -217,14 +213,6 @@ html,body{max-width:100%;overflow-x:hidden}.nav ul a,.menu,.lightbox button,.new
       <div class="section-heading"><div><p class="eyebrow">Végétal · Mouvement · Matière</p><h2 id="title-herbes">Série Graminées et herbes folles</h2></div>
       <p class="section-intro">Découvrez les peintures de cette série. Pour connaître le prix ou la disponibilité d’une œuvre, contactez directement l’artiste.</p></div>
       <div class="work-grid"><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Champs n°2" data-info="Techniques multiples sur papier, 25 × 25 cm" data-src="cadre11.webp" aria-label="Agrandir Champs n°2">
-            <img src="cadre11.webp" alt="Champs n°2, nature et herbes folles sur papier" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Champs n°2</h3><p>Techniques multiples sur papier, 25 × 25 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Champs n°2">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
           <button class="artwork" type="button" data-title="Végétaux I" data-info="Techniques multiples sur papier, 50 × 100 cm" data-src="cadre12.webp" aria-label="Agrandir Végétaux I">
             <img src="cadre12.webp" alt="Végétaux I, herbes folles sur papier" loading="lazy">
             <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
@@ -239,6 +227,14 @@ html,body{max-width:100%;overflow-x:hidden}.nav ul a,.menu,.lightbox button,.new
           </button>
           <div class="work-caption"><h3>Végétaux II</h3><p>Techniques multiples sur papier, 50 × 100 cm</p>
             <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Végétaux II">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
+          </div>
+        </article><article class="work" data-status="unmarked">
+          <button class="artwork" type="button" data-title="Champs n°2" data-info="Techniques multiples sur papier, 25 × 25 cm" data-src="cadre11.webp" aria-label="Agrandir Champs n°2">
+            <img src="cadre11.webp" alt="Champs n°2, nature et herbes folles sur papier" loading="lazy">
+            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
+          </button>
+          <div class="work-caption"><h3>Champs n°2</h3><p>Techniques multiples sur papier, 25 × 25 cm</p>
+            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Champs n°2">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
           </div>
         </article></div>
     </section>
@@ -279,7 +275,7 @@ html,body{max-width:100%;overflow-x:hidden}.nav ul a,.menu,.lightbox button,.new
 <li><time>1988–2000</time><span>Galerie de Villiers, Paris — vente d’œuvres d’art</span></li>
 <li><time>2010–2013</time><span>Dessin et techniques anciennes, Atelier Re-Naissance, Paris. Restauration de tableaux, Atelier du Temps Passé et Viaduc des Arts, Paris.</span></li>
 <li><time>Depuis 2013</time><span>Restauratrice de tableaux et artiste peintre, Villers-Cotterêts</span></li>
-</ol></div><div class="career-contact"><h3>Une question sur son parcours&nbsp;?</h3><p>Pour toute demande professionnelle ou information complémentaire, retrouvez les coordonnées de Sylvie dans la rubrique contact.</p><p><a href="#contact">Contacter l’artiste ↗</a></p></div></div></div></section>
+</ol></div></div></div></section>
 </main>
 <footer class="contact" id="contact"><div class="contact-grid"><div class="contact-copy"><p class="eyebrow">Acquisition · Échange</p><h2>Une œuvre vous touche&nbsp;?</h2><p>Une question sur une peinture, une demande d’acquisition ou une idée de création personnalisée ? Envoyez un message à Sylvie.</p>
 <form class="contact-form" id="contact-form">
