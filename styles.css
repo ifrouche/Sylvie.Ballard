@@ -40,7 +40,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 400 16px/1.7 var(--sans);
+  font: 400 16.5px/1.75 var(--sans);
 }
 
 body.locked {
@@ -275,12 +275,24 @@ button {
   background: var(--sage);
 }
 
+.hero-art a {
+  display: block;
+  text-decoration: none;
+}
+
+.hero-art a:hover img,
+.hero-art a:focus-visible img {
+  transform: scale(1.015);
+  box-shadow: 0 12px 30px rgba(39, 52, 44, .14);
+}
+
 .hero-art img {
   width: 100%;
   max-height: 650px;
   aspect-ratio: 4/5;
   object-fit: contain;
   background: #e4e6dc;
+  transition: transform .35s ease, box-shadow .35s ease;
 }
 
 .hero-caption {
@@ -377,8 +389,8 @@ button {
 .section-intro {
   max-width: 390px;
   margin: 0;
-  color: var(--muted);
-  font-size: .85rem;
+  color: #3f4d43;
+  font-size: .9rem;
 }
 
 .work-grid {
@@ -887,8 +899,8 @@ button {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 1rem;
-  color: #c5d0c5;
-  font-size: .7rem;
+  color: #e2eae1;
+  font-size: .8rem;
 }
 
 .socials {
@@ -1182,7 +1194,7 @@ button {
   }
 
   .hero h1 {
-    font-size: clamp(3.2rem, 14vw, 5.2rem);
+    font-size: clamp(2.85rem, 11.5vw, 4.1rem);
     line-height: .98;
     overflow-wrap: anywhere;
   }
@@ -1228,18 +1240,20 @@ button {
   }
 
   .work-caption h3 {
-    font-size: 1.08rem;
-    line-height: 1.2;
+    font-size: 1.15rem;
+    line-height: 1.22;
   }
 
   .work-caption p {
-    font-size: .72rem;
+    font-size: .85rem;
     line-height: 1.55;
+    color: #3f4d43;
   }
 
   .work-caption a {
-    font-size: .72rem;
+    font-size: .85rem;
     margin-top: .45rem;
+    min-height: 44px;
   }
 
   .status {
@@ -1373,6 +1387,101 @@ button {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+}
+
+
+/* Ancres rapides & bouton retour haut de page (mobile & bureau) */
+.quick-nav {
+  position: sticky;
+  top: var(--nav);
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: .6rem max(16px, calc((100vw - var(--max)) / 2));
+  background: rgba(248, 248, 242, .96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.quick-nav a {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: .45rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: .82rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.quick-nav a:hover,
+.quick-nav a:focus-visible {
+  border-color: var(--forest);
+  background: var(--sage);
+  color: var(--forest);
+}
+
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: calc(82px + env(safe-area-inset-bottom));
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 .85rem;
+  border: 1px solid var(--forest);
+  border-radius: 999px;
+  background: var(--paper-light);
+  color: var(--forest);
+  font-size: .8rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(18, 27, 21, .16);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .25s ease, transform .25s ease;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+.copy-email-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .65rem 1rem;
+  border: 1px solid rgba(255, 255, 255, .45);
+  background: transparent;
+  color: #ffffff;
+  font-size: .82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.copy-email-btn:hover {
+  background: rgba(255, 255, 255, .12);
+}
+
+@media (min-width: 681px) {
+  .back-to-top {
+    bottom: 24px;
   }
 }
 

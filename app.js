@@ -180,4 +180,28 @@
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
   }
+
+  // 7. Bouton retour en haut de page (oeuvres.html)
+  const backToTop = document.getElementById('back-to-top');
+  if (backToTop) {
+    const toggleTop = () => {
+      backToTop.classList.toggle('is-visible', window.scrollY > 420);
+    };
+    window.addEventListener('scroll', toggleTop, { passive: true });
+    toggleTop();
+  }
+
+  // 8. Copier l'adresse e-mail (contact.html)
+  const copyBtn = document.getElementById('copy-email');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      const addr = 'sylvie.bremont@yahoo.fr';
+      try {
+        await navigator.clipboard.writeText(addr);
+        copyBtn.textContent = 'Adresse copiée ✓';
+      } catch (e) {
+        copyBtn.textContent = addr;
+      }
+    });
+  }
 })();
