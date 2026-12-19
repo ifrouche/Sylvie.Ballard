@@ -1097,6 +1097,11 @@ button {
     padding-bottom: calc(64px + env(safe-area-inset-bottom));
   }
 
+  .site-header {
+    backdrop-filter: none;
+    background: var(--paper);
+  }
+
   .nav {
     justify-content: center;
   }
