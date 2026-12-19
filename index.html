@@ -1,316 +1,107 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#eef0e7">
-<title>Sylvie Ballard | Artiste peintre à Villers-Cotterêts | Peinture & nature</title>
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png"><link rel="manifest" href="site.webmanifest">
-<meta name="geo.region" content="FR-02"><meta name="geo.placename" content="Villers-Cotterêts">
-<meta name="description" content="Découvrez les œuvres de Sylvie Ballard, artiste peintre à Villers-Cotterêts. Peintures acryliques entre abstraction lyrique, Jardin de Giverny et poésie végétale. Prix et disponibilité sur demande.">
-<meta property="og:title" content="Sylvie Ballard — Artiste peintre"><meta property="og:description" content="Un univers pictural inspiré par la nature, les jardins et les herbes folles."><meta property="og:image" content="https://ifrouche.github.io/Sylvie-BALLARD/og-image.jpg"><meta property="og:type" content="website"><meta property="og:url" content="https://ifrouche.github.io/Sylvie-BALLARD/">
-<meta name="google-site-verification" content="3HiHQZYncM5YWpE6gguJa-6xmexnixBWKZhsFZEHW9o">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#eef0e7;--paper-light:#f8f8f2;--ink:#27342c;--muted:#68756a;--forest:#344b3b;--moss:#77866b;--sage:#d9e0d1;--sand:#e7dfc9;--clay:#ad7659;--line:rgba(52,75,59,.2);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--max:1320px;--nav:76px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.7 var(--sans)}img{display:block;max-width:100%}a{color:inherit}button{font:inherit}:focus-visible{outline:3px solid var(--clay);outline-offset:4px}.skip{position:absolute;top:-5rem;left:1rem;background:var(--forest);color:white;padding:.7rem 1rem;z-index:99}.skip:focus{top:1rem}.container{width:min(var(--max),calc(100% - 64px));margin:auto}.eyebrow{margin:0 0 1rem;color:var(--clay);font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
-.site-header{position:sticky;top:0;z-index:20;background:rgba(238,240,231,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{width:min(var(--max),calc(100% - 64px));min-height:var(--nav);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:2rem}.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}.brand strong{font:500 1.55rem var(--serif)}.brand span{margin-top:.4rem;color:var(--muted);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase}.nav ul{display:flex;align-items:center;gap:clamp(1rem,2.4vw,2.1rem);margin:0;padding:0;list-style:none}.nav a:not(.brand){font-size:.77rem;font-weight:600;text-decoration:none}.nav ul a:hover{color:var(--clay)}.nav .nav-cta{padding:.72rem 1rem;border:1px solid var(--forest);color:var(--forest)}.menu{display:none;background:none;border:1px solid var(--line);padding:.55rem .8rem;color:var(--forest)}
-.hero{width:min(var(--max),calc(100% - 64px));min-height:min(760px,calc(100svh - var(--nav)));margin:auto;display:grid;grid-template-columns:.92fr 1.08fr;align-items:center;gap:clamp(2rem,6vw,6rem);padding:5.5rem 0 6rem}.hero-copy{max-width:560px}.hero h1{margin:0;font:400 clamp(3.9rem,7.3vw,7.3rem)/.91 var(--serif);letter-spacing:-.055em}.hero h1 em{display:block;color:var(--forest);font-weight:400}.hero-copy>p:not(.eyebrow){max-width:450px;margin:1.8rem 0 0;color:#58675b;font-size:1.03rem;line-height:1.85}.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:.8rem 1.25rem;border:1px solid var(--forest);background:var(--forest);color:white;text-decoration:none;font-size:.77rem;font-weight:700;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px);background:#263b2d}.btn.alt{background:transparent;color:var(--forest)}.btn.alt:hover{background:var(--forest);color:white}.location-note{display:flex;align-items:center;gap:.7rem;margin-top:1.5rem;color:var(--muted);font-size:.72rem;letter-spacing:.05em}.location-note:before{content:'';width:30px;height:1px;background:var(--clay)}.hero-art{position:relative;padding:0 0 2rem 2rem}.hero-art:before{content:'';position:absolute;z-index:-1;left:0;bottom:0;width:75%;height:72%;background:var(--sage)}.hero-art img{width:100%;max-height:650px;aspect-ratio:4/5;object-fit:contain;background:#e4e6dc}.hero-caption{position:absolute;right:0;bottom:0;transform:translateY(35%);padding:1rem 1.35rem;background:var(--forest);color:white}.hero-caption strong{display:block;font:italic 500 1.4rem var(--serif)}.hero-caption span{font-size:.63rem;letter-spacing:.12em;text-transform:uppercase;color:#dce4d9}
-.signature-strip{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}.signature-strip div{padding:1.2rem .8rem;text-align:center;color:var(--muted);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}.signature-strip div+div{border-left:1px solid var(--line)}.signature-strip strong{color:var(--forest)}
-.gallery-section{padding:clamp(4.5rem,8vw,7.5rem) 0}#nouvelles-oeuvres{background:var(--forest);color:#f7f7ef}#nouvelles-oeuvres .eyebrow{color:#d8b697}#nouvelles-oeuvres .section-intro{color:#d1dbd0}#giverny{background:var(--sage)}#herbes{background:var(--sand)}.section-heading{width:min(var(--max),calc(100% - 64px));margin:0 auto 3rem;display:flex;align-items:end;justify-content:space-between;gap:2rem}.section-heading h2,.artist-copy h2,.contact-copy h2{margin:0;font:400 clamp(2.7rem,5vw,4.8rem)/1.02 var(--serif);letter-spacing:-.035em}.section-intro{max-width:390px;margin:0;color:var(--muted);font-size:.85rem}.work-grid{width:min(var(--max),calc(100% - 64px));margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3.5rem 2rem;align-items:start}.work{min-width:0}.artwork{position:relative;display:block;width:100%;padding:0;overflow:hidden;border:0;background:rgba(255,255,255,.55);cursor:zoom-in}.artwork img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:transparent;transition:transform .55s cubic-bezier(.2,.7,.2,1)}.artwork:hover img{transform:scale(1.035)}.status{position:absolute;top:13px;left:13px;padding:.42rem .65rem;background:var(--paper-light);color:var(--forest);font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.status.sold{background:var(--forest);color:white}.zoom-hint{position:absolute;right:12px;bottom:12px;padding:.4rem .6rem;background:rgba(248,248,242,.92);color:var(--forest);font-size:.64rem;opacity:0;transform:translateY(5px);transition:.2s}.artwork:hover .zoom-hint,.artwork:focus-visible .zoom-hint{opacity:1;transform:none}.work-caption{padding:1.1rem .1rem 0}.work-caption h3{margin:0;font:500 1.65rem/1.1 var(--serif)}.work-caption p{margin:.55rem 0 0;color:var(--muted);font-size:.84rem}#nouvelles-oeuvres .work-caption p{color:#d1dbd0}.work-caption a{display:inline-flex;align-items:center;min-height:44px;margin-top:.65rem;padding:.35rem 0;border-bottom:1px solid var(--clay);color:var(--forest);font-size:.84rem;font-weight:700;text-decoration:none}#nouvelles-oeuvres .work-caption a{color:#fff}.work-caption a:hover{color:var(--clay)}.filter-row{width:min(var(--max),calc(100% - 64px));margin:-1.6rem auto 2.4rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.filter-row label{display:inline-flex;align-items:center;gap:.6rem;font-size:.75rem;font-weight:600;cursor:pointer}.filter-row input{width:18px;height:18px;accent-color:var(--forest)}.filter-note{color:var(--muted);font-size:.7rem}.work[hidden]{display:none}
-.artist-section{display:grid;grid-template-columns:.88fr 1.12fr;gap:clamp(2.5rem,7vw,7rem);align-items:center;padding:clamp(4.5rem,8vw,8rem) max(32px,calc((100vw - var(--max))/2));background:var(--paper-light)}.artist-photo{width:min(100%,300px);max-height:400px;aspect-ratio:3/4;object-fit:contain;object-position:center;filter:saturate(.78);justify-self:center}.artist-copy{max-width:640px}.artist-copy h2{margin-bottom:1.6rem}.artist-copy p{color:#59675b;font-size:.9rem;line-height:1.9}.artist-signature{margin-top:1.7rem;color:var(--forest);font:italic 500 1.8rem var(--serif)}
-.contact{padding:clamp(4rem,7vw,7rem) 0 2rem;background:var(--forest);color:#f5f6ef}.contact-grid{width:min(var(--max),calc(100% - 64px));margin:auto;display:grid;grid-template-columns:1.1fr .9fr .8fr;gap:3rem}.contact .eyebrow{color:#d8b697}.contact-copy h2{margin-bottom:1.2rem}.contact p{color:#d3ddd2;font-size:.83rem}.contact a{color:white;text-underline-offset:4px}.contact .btn{margin-top:.8rem;background:var(--paper-light);border-color:var(--paper-light);color:var(--forest)}.contact .btn:hover{background:transparent;color:white}.contact h3{margin:0 0 .7rem;font:500 1.7rem var(--serif)}.footer-bottom{width:min(var(--max),calc(100% - 64px));margin:3.5rem auto 0;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.25);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;color:#c5d0c5;font-size:.7rem}.socials{display:flex;gap:1.2rem}
-.lightbox{position:fixed;inset:0;z-index:100;display:none;grid-template-rows:auto minmax(0,1fr) auto;gap:1rem;padding:1rem;background:rgba(18,27,21,.97);color:white}.lightbox.open{display:grid}.lightbox-top,.lightbox-bottom{display:flex;align-items:center;justify-content:space-between;gap:1rem}.lightbox button{border:1px solid rgba(255,255,255,.45);background:transparent;color:white;padding:.6rem .9rem;cursor:pointer}.lightbox-stage{min-height:0;display:flex;align-items:center;justify-content:center}.lightbox-stage img{width:100%;height:100%;object-fit:contain}.lightbox-bottom{justify-content:center;flex-wrap:wrap;text-align:center}.lightbox-info strong{display:block;font:italic 500 1.5rem var(--serif)}.lightbox-info span{color:#cbd5cb;font-size:.75rem}.lightbox a{color:white;font-size:.75rem}body.locked{overflow:hidden}
-@media(max-width:900px){.nav,.container,.hero,.section-heading,.work-grid,.filter-row,.contact-grid,.footer-bottom{width:min(100% - 40px,var(--max))}.hero{grid-template-columns:1fr 1fr;gap:2rem}.hero h1{font-size:clamp(3.6rem,9vw,6rem)}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem 1.3rem}.contact-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:680px){:root{--nav:66px}.nav{position:relative}.menu{display:block}.nav ul{position:absolute;top:100%;left:-20px;right:-20px;display:none;flex-direction:column;align-items:stretch;gap:0;padding:.5rem 20px 1rem;background:var(--paper);border-bottom:1px solid var(--line)}.nav ul.open{display:flex}.nav li{border-bottom:1px solid var(--line)}.nav ul a{display:block;padding:.8rem .2rem}.nav .nav-cta{display:inline-block;margin:.5rem 0;padding:.65rem .8rem}.hero{grid-template-columns:1fr;padding:3.8rem 0 4.5rem;gap:3rem}.hero h1{font-size:clamp(4rem,17vw,6rem)}.hero-art{width:min(100%,520px);justify-self:center;padding-left:1rem}.signature-strip{grid-template-columns:1fr}.signature-strip div+div{border-left:0;border-top:1px solid var(--line)}.section-heading{display:block;margin-bottom:2rem}.section-intro{margin-top:1rem}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.2rem .85rem}.work-caption{padding-top:.85rem}.work-caption h3{font-size:1.08rem;line-height:1.2}.work-caption p{font-size:.72rem;line-height:1.55}.work-caption a{font-size:.72rem;margin-top:.45rem}.status{top:8px;left:8px;padding:.3rem .45rem;font-size:.55rem}.artist-section{grid-template-columns:1fr;gap:2.2rem;padding:4rem 20px}.artist-photo{width:min(100%,240px);max-height:360px;aspect-ratio:3/4;object-fit:contain}.contact-grid{grid-template-columns:1fr;gap:2rem}.footer-bottom{flex-direction:column}}
-@media(max-width:390px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.actions .btn{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef0e7">
+  <title>Sylvie Ballard | Artiste peintre à Villers-Cotterêts | Peinture &amp; nature</title>
 
-/* Enrichissements galerie : atelier, actualités, formulaire et apparitions douces */
-.atelier-section{padding:clamp(4.5rem,8vw,7.5rem) 0;background:var(--paper-light)}
-.atelier-grid{width:min(var(--max),calc(100% - 64px));margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
-.atelier-visual{position:relative;padding:0 1.5rem 1.5rem 0;max-width:390px;margin:auto}.atelier-visual:after{content:'';position:absolute;z-index:0;right:0;bottom:0;width:72%;height:65%;background:var(--sage)}
-.atelier-visual img{position:relative;z-index:1;width:min(100%,340px);max-height:430px;aspect-ratio:3/4;object-fit:cover;object-position:center;filter:saturate(.82);margin:auto}
-.atelier-copy h2,.news-copy h2{margin:0 0 1.2rem;font:400 clamp(2.6rem,4.8vw,4.3rem)/1.04 var(--serif);letter-spacing:-.035em}
-.atelier-copy>p:not(.eyebrow){color:#59675b;font-size:.9rem;line-height:1.9}
-.atelier-points{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
-.atelier-point{padding-top:1rem;border-top:1px solid var(--line)}.atelier-point strong{display:block;color:var(--forest);font:500 1.15rem var(--serif)}.atelier-point span{display:block;margin-top:.35rem;color:var(--muted);font-size:.68rem;line-height:1.6}
-.news-band{padding:3rem 0;background:var(--sand)}.news-inner{width:min(var(--max),calc(100% - 64px));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:2rem}.news-copy{max-width:680px}.news-copy h2{font-size:clamp(2rem,3.8vw,3.2rem);margin-bottom:.6rem}.news-copy p{margin:0;color:#58675b;font-size:.83rem}.news-links{display:flex;gap:.7rem;flex-wrap:wrap}.news-links a{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1rem;border:1px solid var(--forest);color:var(--forest);font-size:.72rem;font-weight:700;text-decoration:none}.news-links a:hover{background:var(--forest);color:white}
-.contact-form{margin-top:1.4rem;display:grid;gap:.75rem}.contact-form label{display:grid;gap:.3rem;color:#e0e7dc;font-size:.88rem;font-weight:600}.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:.75rem .8rem;border:1px solid rgba(255,255,255,.35);border-radius:0;background:rgba(255,255,255,.08);color:white;font:400 1rem var(--sans)}.contact-form select option{color:var(--ink)}.contact-form textarea{min-height:100px;resize:vertical}.contact-form input::placeholder,.contact-form textarea::placeholder{color:#c5d0c5}.contact-form .btn{width:max-content;cursor:pointer}.form-note{margin:.25rem 0 0!important;font-size:.8rem!important;color:#c5d0c5!important}
-.lightbox-status{display:block;margin-top:.35rem;color:#d8b697;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}.lightbox-info{max-width:min(440px,45vw)}.lightbox-bottom #large-mail[hidden]{display:none}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.is-visible{opacity:1;transform:none}
-@media(max-width:900px){.atelier-grid{grid-template-columns:1fr 1fr}.news-inner{align-items:flex-start;flex-direction:column}}
-@media(max-width:680px){.atelier-grid{width:min(100% - 40px,var(--max));grid-template-columns:1fr}.atelier-visual{max-width:520px}.atelier-points{grid-template-columns:1fr}.news-inner{width:min(100% - 40px,var(--max))}.lightbox-info{max-width:100%;order:-1;width:100%}.lightbox-bottom{gap:.65rem}.lightbox-bottom #large-mail{width:100%;padding:.5rem}}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+  <!-- Icônes & Manifest -->
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
 
+  <!-- Métadonnées SEO & Géolocalisation -->
+  <meta name="geo.region" content="FR-02">
+  <meta name="geo.placename" content="Villers-Cotterêts">
+  <meta name="description" content="Découvrez les œuvres de Sylvie Ballard, artiste peintre à Villers-Cotterêts. Peintures acryliques entre abstraction lyrique, Jardin de Giverny et poésie végétale. Prix et disponibilité sur demande.">
+  <meta name="google-site-verification" content="3HiHQZYncM5YWpE6gguJa-6xmexnixBWKZhsFZEHW9o">
 
+  <!-- Open Graph (Réseaux sociaux) -->
+  <meta property="og:title" content="Sylvie Ballard | Artiste peintre à Villers-Cotterêts | Peinture &amp; nature">
+  <meta property="og:description" content="Découvrez les œuvres de Sylvie Ballard, artiste peintre à Villers-Cotterêts. Peintures acryliques entre abstraction lyrique, Jardin de Giverny et poésie végétale. Prix et disponibilité sur demande.">
+  <meta property="og:image" content="https://ifrouche.github.io/Sylvie-BALLARD/og-image.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ifrouche.github.io/Sylvie-BALLARD/">
 
-/* Parcours, expositions et portraits plus discrets */
-.exhibition-list,.career-list{list-style:none;padding:0;margin:1.3rem 0 0;display:grid;gap:.9rem}
-.exhibition-list li,.career-list li{display:grid;grid-template-columns:minmax(125px, .34fr) 1fr;gap:1rem;align-items:start;color:#435247;font-size:.84rem;line-height:1.65}
-.exhibition-list time,.career-list time{color:var(--clay);font-weight:700;font-size:.76rem}
-.exhibition-list em{color:var(--muted);font-size:.76rem}
-.career-section{padding:clamp(4rem,7vw,6.5rem) 0;background:var(--sage)}
-.career-inner{width:min(var(--max),calc(100% - 64px));margin:auto}
-.career-inner>h2{margin:0;font:400 clamp(2.5rem,5vw,4.2rem)/1.08 var(--serif);letter-spacing:-.03em}
-.career-columns{display:grid;grid-template-columns:1fr;gap:clamp(2rem,7vw,7rem);margin-top:2.5rem}
-.career-columns h3{margin:0;font:500 1.55rem var(--serif);color:var(--forest)}
-.career-list li{grid-template-columns:130px 1fr;padding-bottom:.9rem;border-bottom:1px solid var(--line)}
-@media(max-width:680px){.career-inner{width:min(100% - 40px,var(--max))}.career-columns{grid-template-columns:1fr}.exhibition-list li,.career-list li{grid-template-columns:1fr;gap:.15rem}.artist-photo{width:min(100%,280px);max-height:360px}.atelier-visual img{width:min(100%,280px);max-height:360px}}
+  <!-- Polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 
-.footer-legal a{color:#e1e8dd}.legal-note{display:none;padding:1.5rem 0;background:#263b2d;color:#dce4d9}.legal-note:target{display:block}.legal-inner{width:min(var(--max),calc(100% - 64px));margin:auto}.legal-inner h3{margin:0 0 .7rem;font:500 1.2rem var(--serif);color:#fff}.legal-inner p{font-size:.76rem;line-height:1.65;color:#dce4d9}.legal-inner a{color:#fff;text-underline-offset:3px}
-html,body{max-width:100%;overflow-x:hidden}.nav ul a,.menu,.lightbox button,.news-links a{min-height:44px}.work-caption h3,.section-heading h2,.career-inner>h2{overflow-wrap:anywhere}.lightbox button{min-width:44px;min-height:44px}
-@media(max-width:680px){.hero h1{font-size:clamp(3.2rem,14vw,5.2rem);line-height:.98;overflow-wrap:anywhere}.hero{padding-top:2.8rem}.section-heading h2,.artist-copy h2,.contact-copy h2,.career-inner>h2{font-size:clamp(2.25rem,10vw,3.3rem)}.exhibition-list li,.career-list li{grid-template-columns:1fr;gap:.15rem}.career-columns{grid-template-columns:1fr}.contact-form .btn{width:100%}.lightbox{padding:.65rem}.lightbox-bottom{gap:.5rem}.lightbox-info strong{font-size:1.25rem}}
-@media(max-width:390px){.brand strong{font-size:1.3rem}.menu{padding:.45rem .65rem}.hero h1{font-size:clamp(2.9rem,13.5vw,4.2rem)}}
-</style></head>
-<body><a class="skip" href="#contenu">Aller au contenu</a>
-<header class="site-header"><nav class="nav" aria-label="Navigation principale"><a class="brand" href="#accueil"><strong>Sylvie Ballard</strong><span>Artiste peintre</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menu ☰</button><ul id="menu"><li><a href="#nouvelles-oeuvres">Nouveautés</a></li><li><a href="#giverny">Jardin de Giverny</a></li><li><a href="#herbes">Herbes folles</a></li><li><a href="#atelier">L’atelier</a></li><li><a href="#demarche">L’artiste</a></li><li><a href="#parcours">Parcours</a></li><li><a class="nav-cta" href="#contact">Me contacter</a></li></ul></nav></header>
-<main id="contenu">
-<section class="hero" id="accueil"><div class="hero-copy"><p class="eyebrow">Peinture · Nature · Émotion</p><h1>La nature<br>en <em>liberté.</em></h1><p>Peintre à Villers-Cotterêts. Entre vertiges chromatiques et silence immobile, du Jardin de Giverny aux herbes folles de nos campagnes.</p><div class="actions"><a class="btn" href="#nouvelles-oeuvres">Découvrir les œuvres ↗</a><a class="btn alt" href="#demarche">La démarche artistique</a></div><p class="location-note">Artiste peintre à Villers-Cotterêts · Hauts-de-France</p></div><div class="hero-art"><img src="cadre19.webp" alt="Poésie végétale, tableau de Sylvie Ballard"><div class="hero-caption"><strong>Poésie végétale</strong><span>Œuvre à découvrir</span></div></div></section>
-<div class="signature-strip"><div><strong>Peintures originales</strong> · Acrylique & techniques mixtes</div><div><strong>Prix sur demande</strong> · Contact direct avec l’artiste</div><div><strong>Villers-Cotterêts</strong> · Hauts-de-France</div></div>
-<section class="gallery-section" id="nouvelles-oeuvres" aria-labelledby="title-nouvelles-oeuvres">
-      <div class="section-heading"><div><p class="eyebrow">Les dernières créations</p><h2 id="title-nouvelles-oeuvres">Nouveautés</h2></div>
-      <p class="section-intro">Découvrez les peintures de cette série. Pour connaître le prix ou la disponibilité d’une œuvre, contactez directement l’artiste.</p></div>
-      <div class="work-grid"><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Poésie végétale" data-info="Acrylique et rehauts pastels sur toile, 97 × 130 cm" data-src="cadre19.webp" aria-label="Agrandir Poésie végétale">
-            <img src="cadre19.webp" alt="Poésie végétale, peinture acrylique et pastels sur toile par Sylvie Ballard" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Poésie végétale</h3><p>Acrylique et rehauts pastels sur toile, 97 × 130 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Poésie végétale">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Murmure des herbes hautes" data-info="Technique mixte sur papier, 85 × 85 cm" data-src="cadre20.webp" aria-label="Agrandir Murmure des herbes hautes">
-            <img src="cadre20.webp" alt="Murmure des herbes hautes, technique mixte sur papier par Sylvie Ballard" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Murmure des herbes hautes</h3><p>Technique mixte sur papier, 85 × 85 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Murmure des herbes hautes">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Végétaux III" data-info="Techniques multiples sur papier, 60 × 80 cm" data-src="cadre18.webp" aria-label="Agrandir Végétaux III">
-            <img src="cadre18.webp" alt="Végétaux III, techniques multiples sur papier par Sylvie Ballard" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Végétaux III</h3><p>Techniques multiples sur papier, 60 × 80 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Végétaux III">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article></div>
-    </section><section class="gallery-section" id="giverny" aria-labelledby="title-giverny">
-      <div class="section-heading"><div><p class="eyebrow">Lumière · Eau · Couleur</p><h2 id="title-giverny">Série Jardin de Giverny</h2></div>
-      <p class="section-intro">Découvrez les peintures de cette série. Pour connaître le prix ou la disponibilité d’une œuvre, contactez directement l’artiste.</p></div>
-      <div class="work-grid"><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Éclats suspendus" data-info="Acrylique, pastels, peinture aérosol sur toile, 80 × 80 cm" data-src="cadre1.webp" aria-label="Agrandir Éclats suspendus">
-            <img src="cadre1.webp" alt="Éclats suspendus, peinture abstraite acrylique et pastels" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Éclats suspendus</h3><p>Acrylique, pastels, peinture aérosol sur toile, 80 × 80 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Éclats suspendus">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="sold">
-          <button class="artwork" type="button" data-title="Reflets tremblants" data-info="Acrylique et rehauts pastels sur toile, 80 × 80 cm" data-src="cadre2.webp" aria-label="Agrandir Reflets tremblants">
-            <img src="cadre2.webp" alt="Reflets tremblants, fleurs et eau, style Giverny" loading="lazy"><span class="status sold">Vendue</span>
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Reflets tremblants</h3><p>Acrylique et rehauts pastels sur toile, 80 × 80 cm</p>
-          </div>
-        </article><article class="work" data-status="sold">
-          <button class="artwork" type="button" data-title="Silence immobile" data-info="Acrylique et rehauts pastels sur toile, 89 × 116 cm" data-src="cadre3.webp" aria-label="Agrandir Silence immobile">
-            <img src="cadre3.webp" alt="Silence immobile, grande toile abstraite lyrique" loading="lazy"><span class="status sold">Vendue</span>
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Silence immobile</h3><p>Acrylique et rehauts pastels sur toile, 89 × 116 cm</p>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Impulsion florale" data-info="Acrylique sur toile, 50 × 61 cm" data-src="cadre4.webp" aria-label="Agrandir Impulsion florale">
-            <img src="cadre4.webp" alt="Impulsion florale, motifs végétaux" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Impulsion florale</h3><p>Acrylique sur toile, 50 × 61 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Impulsion florale">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Éveil nocturne" data-info="Acrylique et rehauts pastels sur toile, 50 × 61 cm" data-src="cadre5.webp" aria-label="Agrandir Éveil nocturne">
-            <img src="cadre5.webp" alt="Éveil nocturne, art abstrait aux rehauts de pastels" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Éveil nocturne</h3><p>Acrylique et rehauts pastels sur toile, 50 × 61 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Éveil nocturne">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Territoires fragmentés" data-info="Acrylique sur toile, 73 × 116 cm" data-src="cadre6.webp" aria-label="Agrandir Territoires fragmentés">
-            <img src="cadre6.webp" alt="Territoires fragmentés, peinture acrylique grand format" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Territoires fragmentés</h3><p>Acrylique sur toile, 73 × 116 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Territoires fragmentés">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Douceur indocile" data-info="Acrylique et rehauts pastels sur toile, 60 × 73 cm" data-src="cadre7.webp" aria-label="Agrandir Douceur indocile">
-            <img src="cadre7.webp" alt="Douceur indocile, acrylique et pastels secs" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Douceur indocile</h3><p>Acrylique et rehauts pastels sur toile, 60 × 73 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Douceur indocile">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Rêve sur l&#x27;eau" data-info="Acrylique sur toile, 80 × 80 cm" data-src="cadre8.webp" aria-label="Agrandir Rêve sur l&#x27;eau">
-            <img src="cadre8.webp" alt="Rêve sur l&#x27;eau, tableau bleu et vert" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Rêve sur l&#x27;eau</h3><p>Acrylique sur toile, 80 × 80 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Rêve sur l&#x27;eau">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Rythme suspendu" data-info="Acrylique sur toile, 46 × 55 cm" data-src="cadre9.webp" aria-label="Agrandir Rythme suspendu">
-            <img src="cadre9.webp" alt="Rythme suspendu, mouvement et texture" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Rythme suspendu</h3><p>Acrylique sur toile, 46 × 55 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Rythme suspendu">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Sans titre" data-info="Techniques multiples sur papier, 31,5 × 23,5 cm" data-src="cadre10.webp" aria-label="Agrandir Sans titre">
-            <img src="cadre10.webp" alt="Sans titre, composition abstraite sur papier" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Sans titre</h3><p>Techniques multiples sur papier, 31,5 × 23,5 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Sans titre">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Ciel et eau" data-info="Acrylique sur toile, 60 × 80 cm" data-src="cadre13.webp" aria-label="Agrandir Ciel et eau">
-            <img src="cadre13.webp" alt="Ciel et eau, marine abstraite" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Ciel et eau</h3><p>Acrylique sur toile, 60 × 80 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Ciel et eau">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Échos végétaux" data-info="Acrylique sur toile, 50 × 65 cm" data-src="cadre14.webp" aria-label="Agrandir Échos végétaux">
-            <img src="cadre14.webp" alt="Échos végétaux, art inspiré par les jardins" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Échos végétaux</h3><p>Acrylique sur toile, 50 × 65 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Échos végétaux">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Variations végétales I et II" data-info="Techniques multiples sur papier, 33 × 100 cm (× 2)" data-src="cadre15.webp" aria-label="Agrandir Variations végétales I et II">
-            <img src="cadre15.webp" alt="Variations végétales I et II, diptyque sur papier" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Variations végétales I et II</h3><p>Techniques multiples sur papier, 33 × 100 cm (× 2)</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Variations végétales I et II">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Glycines" data-info="Acrylique, pigments, pastels à l&#x27;huile sur papier, 82 × 110 cm" data-src="cadre16.webp" aria-label="Agrandir Glycines">
-            <img src="cadre16.webp" alt="Glycines, grande œuvre abstraite lyrique" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Glycines</h3><p>Acrylique, pigments, pastels à l&#x27;huile sur papier, 82 × 110 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Glycines">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article></div>
-    </section><section class="gallery-section" id="herbes" aria-labelledby="title-herbes">
-      <div class="section-heading"><div><p class="eyebrow">Végétal · Mouvement · Matière</p><h2 id="title-herbes">Série Graminées et herbes folles</h2></div>
-      <p class="section-intro">Découvrez les peintures de cette série. Pour connaître le prix ou la disponibilité d’une œuvre, contactez directement l’artiste.</p></div>
-      <div class="work-grid"><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Végétaux I" data-info="Techniques multiples sur papier, 50 × 100 cm" data-src="cadre12.webp" aria-label="Agrandir Végétaux I">
-            <img src="cadre12.webp" alt="Végétaux I, herbes folles sur papier" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Végétaux I</h3><p>Techniques multiples sur papier, 50 × 100 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Végétaux I">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Végétaux II" data-info="Techniques multiples sur papier, 50 × 100 cm" data-src="cadre17.webp" aria-label="Agrandir Végétaux II">
-            <img src="cadre17.webp" alt="Végétaux II, herbes folles sur papier" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Végétaux II</h3><p>Techniques multiples sur papier, 50 × 100 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Végétaux II">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article><article class="work" data-status="unmarked">
-          <button class="artwork" type="button" data-title="Champs n°2" data-info="Techniques multiples sur papier, 25 × 25 cm" data-src="cadre11.webp" aria-label="Agrandir Champs n°2">
-            <img src="cadre11.webp" alt="Champs n°2, nature et herbes folles sur papier" loading="lazy">
-            <span class="zoom-hint" aria-hidden="true">Voir l’œuvre ↗</span>
-          </button>
-          <div class="work-caption"><h3>Champs n°2</h3><p>Techniques multiples sur papier, 25 × 25 cm</p>
-            <a href="mailto:sylvie.bremont@yahoo.fr?subject=Demande d’information : Champs n°2">Demander le prix et la disponibilité <span aria-hidden="true">↗</span></a>
-          </div>
-        </article></div>
+  <!-- Feuille de style commune -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <!-- ========================================================================
+       EN-TÊTE & NAVIGATION
+       ======================================================================== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="index.html">
+        <strong>Sylvie Ballard</strong>
+        <span>Artiste peintre</span>
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menu ☰</button>
+      <ul id="menu">
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="oeuvres.html">Œuvres</a></li>
+        <li><a href="atelier.html">L’atelier</a></li>
+        <li><a href="artiste.html">L’artiste</a></li>
+        <li><a class="nav-cta" href="contact.html">Me contacter</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <!-- ======================================================================
+         ACCUEIL (HERO)
+         ====================================================================== -->
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow">Peinture · Nature · Émotion</p>
+        <h1>La nature<br>en <em>liberté.</em></h1>
+        <p>Peintre à Villers-Cotterêts. Entre vertiges chromatiques et silence immobile, du Jardin de Giverny aux herbes folles de nos campagnes.</p>
+        <div class="actions">
+          <a class="btn" href="oeuvres.html">Découvrir les œuvres ↗</a>
+          <a class="btn alt" href="artiste.html">La démarche artistique</a>
+        </div>
+        <p class="location-note">Artiste peintre à Villers-Cotterêts · Hauts-de-France</p>
+      </div>
+      <div class="hero-art">
+        <img src="cadre19.webp" alt="Poésie végétale, tableau de Sylvie Ballard">
+        <div class="hero-caption">
+          <strong>Poésie végétale</strong>
+          <span>Œuvre à découvrir</span>
+        </div>
+      </div>
     </section>
 
-<section class="atelier-section" id="atelier" aria-labelledby="title-atelier">
-  <div class="atelier-grid">
-    <div class="atelier-visual reveal"><img src="atelier.webp" alt="Sylvie Ballard dans son univers de création" loading="lazy"></div>
-    <div class="atelier-copy reveal">
-      <p class="eyebrow">Le geste · La matière · La couleur</p>
-      <h2 id="title-atelier">Dans l’univers de l’atelier</h2>
-      <p>Le travail de Sylvie associe peinture acrylique, pigments et pastels. Les matières se superposent et dialoguent ; les contrastes, les traces et les textures participent à la construction de chaque composition.</p>
-      <p>Formée au dessin et aux techniques anciennes, Sylvie exerce également la restauration de tableaux depuis 2013. Cette activité professionnelle complète son parcours de peintre.</p>
-      <div class="atelier-points">
-        <div class="atelier-point"><strong>Acrylique</strong><span>Une matière picturale au cœur de sa pratique.</span></div>
-        <div class="atelier-point"><strong>Pigments & pastels</strong><span>Des rehauts et des textures superposées.</span></div>
-        <div class="atelier-point"><strong>Restauration</strong><span>Une activité professionnelle exercée depuis 2013.</span></div>
-      </div>
-      <div class="actions"><a class="btn" href="#contact">Parler d’un projet ↗</a></div>
+    <div class="signature-strip">
+      <div><strong>Peintures originales</strong> · Acrylique &amp; techniques mixtes</div>
+      <div><strong>Prix sur demande</strong> · Contact direct avec l’artiste</div>
+      <div><strong>Villers-Cotterêts</strong> · Hauts-de-France</div>
     </div>
-  </div>
-</section>
-<section class="news-band" aria-label="Actualités de l’artiste">
-  <div class="news-inner">
-    <div class="news-copy"><p class="eyebrow">Rencontres · Expositions</p><h2>Expositions passées</h2><ul class="exhibition-list">
-<li><time datetime="2026-07">Juillet 2026</time><span>Maison du Temps Jadis, Vernon</span></li>
-<li><time datetime="2026-04">Avril 2026</time><span>Galerie L’Art au 4, Soissons <em>(exposition collective)</em></span></li>
-<li><time datetime="2025-11/2025-12">Novembre–décembre 2025</time><span>Au Bon Coin, café associatif, Soissons</span></li>
-<li><time datetime="2022">2022</time><span>Arthèque « Faits de Gestes », médiathèque Alexandre-Dumas, Villers-Cotterêts</span></li>
-<li><time datetime="2015">2015</time><span>Pavillon Henri II, Villers-Cotterêts</span></li>
-</ul></div>
-    <div class="news-links"><a href="https://www.facebook.com/sylvie.ballard.92" target="_blank" rel="noopener noreferrer">Suivre sur Facebook ↗</a><a href="https://www.linkedin.com/in/sylvie-ballard-bremont-a240a6112/" target="_blank" rel="noopener noreferrer">Voir LinkedIn ↗</a></div>
-  </div>
-</section>
-<section class="artist-section" id="demarche"><img class="artist-photo" src="portrait-sylvie.webp" alt="Portrait de l’artiste peintre Sylvie Ballard dans son atelier à Villers-Cotterêts" loading="lazy"><div class="artist-copy"><p class="eyebrow">L’artiste · Son univers</p><h2>Démarche artistique</h2><p>Installée à <strong>Villers-Cotterêts</strong> dans les Hauts-de-France, <strong>Sylvie Ballard</strong> développe un univers où le paysage devient une sensation plutôt qu’un sujet à reproduire. La nature, les jardins et les herbes libres sont des points de départ pour explorer la couleur, le mouvement et la mémoire des lieux.</p>
-<p>Entre abstraction lyrique et évocation sensible du vivant, ses compositions laissent une place à l’imprévu et à l’interprétation. Elles invitent chacun à construire son propre regard et à prolonger le voyage au-delà de la toile.</p><p class="artist-signature">Sylvie Ballard</p></div></section>
-<section class="career-section" id="parcours" aria-labelledby="career-title"><div class="career-inner"><p class="eyebrow">Formation · Expérience</p><h2 id="career-title">Parcours artistique & professionnel</h2><div class="career-columns"><div><h3>Formation et expérience</h3><ol class="career-list">
-<li><time>1985–1988</time><span>École des Beaux-Arts de Reims</span></li>
-<li><time>1988–2000</time><span>Galerie de Villiers, Paris — vente d’œuvres d’art</span></li>
-<li><time>2010–2013</time><span>Dessin et techniques anciennes, Atelier Re-Naissance, Paris. Restauration de tableaux, Atelier du Temps Passé et Viaduc des Arts, Paris.</span></li>
-<li><time>Depuis 2013</time><span>Restauratrice de tableaux et artiste peintre, Villers-Cotterêts</span></li>
-</ol></div></div></div></section>
-</main>
-<footer class="contact" id="contact"><div class="contact-grid"><div class="contact-copy"><p class="eyebrow">Acquisition · Échange</p><h2>Une œuvre vous touche&nbsp;?</h2><p>Une question sur une peinture, une demande d’acquisition ou une idée de création personnalisée ? Envoyez un message à Sylvie.</p>
-<form class="contact-form" id="contact-form">
-<label for="visitor-name">Votre nom<input id="visitor-name" name="name" autocomplete="name" placeholder="Votre nom" required></label>
-<label for="visitor-email">Votre adresse e-mail<input id="visitor-email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr" required></label>
-<label for="visitor-topic">Votre demande<select id="visitor-topic" name="topic"><option>Renseignement sur une œuvre</option><option>Acquisition d’une œuvre</option><option>Projet personnalisé</option><option>Visite de l’atelier</option><option>Autre demande</option></select></label>
-<label for="visitor-message">Votre message<textarea id="visitor-message" name="message" placeholder="Précisez le titre de l’œuvre ou votre projet…" required></textarea></label>
-<button class="btn" type="submit">Préparer mon message ↗</button>
-<p class="form-note">Ce formulaire prépare un e-mail dans votre propre messagerie : aucun message n’est transmis ni enregistré par ce site. Si rien ne s’ouvre, écrivez directement à <a href="mailto:sylvie.bremont@yahoo.fr">sylvie.bremont@yahoo.fr</a>.</p>
-</form></div><div><h3>L’atelier</h3><p>Pour découvrir les œuvres ou échanger autour d’un projet, contactez Sylvie afin de convenir d’un rendez-vous. Sylvie exerce également une activité de restauration de tableaux.</p><p><a href="mailto:sylvie.bremont@yahoo.fr">sylvie.bremont@yahoo.fr</a><br><a href="tel:+33649786954">06 49 78 69 54</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=20+rue+du+General+Mangin+02600+Villers-Cotterets" target="_blank" rel="noopener noreferrer">20 rue du Général Mangin, 02600 Villers-Cotterêts</a></p></div><div><h3>Suivre mon actualité</h3><p><a href="https://www.facebook.com/sylvie.ballard.92" target="_blank" rel="noopener noreferrer">Facebook</a><br><a href="https://www.linkedin.com/in/sylvie-ballard-bremont-a240a6112/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> Sylvie Ballard. Tous droits réservés.</span><span>Artiste peintre · Villers-Cotterêts, France</span><span class="footer-legal"><a href="#informations-legales">Informations légales & confidentialité</a></span></div>
-<section class="legal-note" id="informations-legales" aria-labelledby="legal-title"><div class="legal-inner"><h3 id="legal-title">Informations légales & confidentialité</h3><p><strong>Éditrice du site :</strong> Sylvie Ballard, 20 rue du Général Mangin, 02600 Villers-Cotterêts, France. Contact : <a href="mailto:sylvie.bremont@yahoo.fr">sylvie.bremont@yahoo.fr</a> · <a href="tel:+33649786954">06 49 78 69 54</a>.</p><p><strong>Hébergement :</strong> site publié avec GitHub Pages (GitHub, Inc.). Les coordonnées postales et téléphoniques légales de l’hébergeur doivent être ajoutées avant publication pour compléter les mentions obligatoires.</p><p><strong>Données du formulaire :</strong> le formulaire ouvre le logiciel de messagerie du visiteur et ne transmet aucune donnée à ce site. Les informations saisies servent uniquement à préparer l’e-mail que le visiteur choisit ensuite d’envoyer. Le site ne stocke pas ces messages. Le service de mesure d’audience GoatCounter est chargé séparément ; sa configuration et sa politique de conservation doivent être vérifiées dans ses paramètres.</p></div></section></footer>
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="large-title" aria-describedby="large-info" aria-hidden="true" tabindex="-1"><div class="lightbox-top"><span style="font-size:.68rem;letter-spacing:.14em;text-transform:uppercase">Galerie Sylvie Ballard</span><button type="button" id="close">Fermer ✕</button></div><div class="lightbox-stage"><img id="large-img" src="data:," alt=""></div><div class="lightbox-bottom"><button type="button" id="previous" aria-label="Œuvre précédente">←</button><div class="lightbox-info"><strong id="large-title"></strong><span id="large-info"></span><span class="lightbox-status" id="large-status"></span></div><button type="button" id="next" aria-label="Œuvre suivante">→</button><a id="large-mail" href="mailto:sylvie.bremont@yahoo.fr">Demander le prix et la disponibilité ↗</a></div></div>
-<script>
-(()=>{
-const menuBtn=document.querySelector('.menu'),menu=document.getElementById('menu');
-menuBtn.addEventListener('click',()=>{const open=menuBtn.getAttribute('aria-expanded')==='true';menuBtn.setAttribute('aria-expanded',String(!open));menu.classList.toggle('open',!open)});
-menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
-const filter=document.createElement('div');filter.className='filter-row';filter.innerHTML='<label><input type="checkbox" id="hide-sold"> Masquer les œuvres vendues</label><span class="filter-note" id="count"></span>';
-const giverny=document.getElementById('giverny');giverny.insertBefore(filter,giverny.querySelector('.work-grid'));
-const hide=document.getElementById('hide-sold'),count=document.getElementById('count'),works=[...document.querySelectorAll('.work')];
-function update(){let n=0;works.forEach(w=>{const hidden=hide.checked&&w.dataset.status==='sold';w.hidden=hidden;if(!hidden)n++});count.textContent=n+' œuvres affichées'}hide.addEventListener('change',update);update();
-const box=document.getElementById('lightbox'),img=document.getElementById('large-img'),title=document.getElementById('large-title'),info=document.getElementById('large-info'),status=document.getElementById('large-status'),mail=document.getElementById('large-mail');
-let current=0,visible=[],focusBack=null;
-function show(n){visible=[...document.querySelectorAll('.work:not([hidden]) .artwork')];if(!visible.length)return;current=(n+visible.length)%visible.length;const b=visible[current],sold=b.closest('.work').dataset.status==='sold';img.src=b.dataset.src;img.alt=b.querySelector('img').alt;title.textContent=b.dataset.title;info.textContent=b.dataset.info;status.textContent=sold?'Œuvre vendue':'Prix et disponibilité sur demande';mail.hidden=sold;mail.href='mailto:sylvie.bremont@yahoo.fr?subject='+encodeURIComponent('Demande d’information : '+b.dataset.title)}
-function open(b){focusBack=b;visible=[...document.querySelectorAll('.work:not([hidden]) .artwork')];show(visible.indexOf(b));box.classList.add('open');box.setAttribute('aria-hidden','false');document.body.classList.add('locked');try{if(!(history.state&&history.state.lightbox))history.pushState({lightbox:true},'')}catch(e){}document.getElementById('close').focus()}
-function close(fromHistory){if(!box.classList.contains('open'))return;box.classList.remove('open');box.setAttribute('aria-hidden','true');document.body.classList.remove('locked');if(focusBack&&document.contains(focusBack))focusBack.focus();if(!fromHistory&&history.state&&history.state.lightbox)history.back()}
-window.addEventListener('popstate',()=>{if(box.classList.contains('open'))close(true)});
-function trapFocus(e){if(!box.classList.contains('open')||e.key!=='Tab')return;const nodes=[...box.querySelectorAll('button:not([disabled]),a[href]:not([hidden])')].filter(el=>el.offsetParent!==null);if(!nodes.length){e.preventDefault();box.focus();return}const first=nodes[0],last=nodes[nodes.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}
-document.querySelectorAll('.artwork').forEach(b=>b.addEventListener('click',()=>open(b)));
-document.getElementById('close').addEventListener('click',()=>close());document.getElementById('previous').addEventListener('click',()=>show(current-1));document.getElementById('next').addEventListener('click',()=>show(current+1));
-box.addEventListener('click',e=>{if(e.target===box)close()});document.addEventListener('keydown',e=>{if(box.classList.contains('open')){if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1);trapFocus(e)}});
-const form=document.getElementById('contact-form');form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const body='Nom : '+d.get('name')+'\nE-mail : '+d.get('email')+'\nDemande : '+d.get('topic')+'\n\nMessage :\n'+d.get('message');const subject='Contact depuis le site Sylvie Ballard - '+d.get('topic');window.location.href='mailto:sylvie.bremont@yahoo.fr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)});
-const revealItems=document.querySelectorAll('.atelier-section .reveal,.news-inner,.artist-section,.work');
-if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){revealItems.forEach(el=>el.classList.add('reveal'));const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}}),{threshold:.12});revealItems.forEach(el=>observer.observe(el))}else{revealItems.forEach(el=>el.classList.add('is-visible'))}
-document.getElementById('year').textContent=new Date().getFullYear();
-})();
-</script><script data-goatcounter="https://ifrouche.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body></html>
+  </main>
+
+  <!-- ========================================================================
+       PIED DE PAGE
+       ======================================================================== -->
+  <footer class="contact">
+    <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
+      <span>© <span id="year">2026</span> Sylvie Ballard. Tous droits réservés.</span>
+      <span>Artiste peintre · Villers-Cotterêts, France</span>
+      <span class="footer-legal"><a href="contact.html#informations-legales">Informations légales &amp; confidentialité</a></span>
+    </div>
+  </footer>
+
+  <!-- Scripts communs -->
+  <script src="app.js"></script>
+  <!-- Mesure d'audience GoatCounter -->
+  <script data-goatcounter="https://ifrouche.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
