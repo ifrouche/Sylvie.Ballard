@@ -18,32 +18,6 @@
     });
   }
 
-  // 2. Filtre "Masquer les œuvres vendues" (présent uniquement sur oeuvres.html)
-  const giverny = document.getElementById('giverny');
-  if (giverny) {
-    const filter = document.createElement('div');
-    filter.className = 'filter-row';
-    filter.innerHTML = '<label><input type="checkbox" id="hide-sold"> Masquer les œuvres vendues</label><span class="filter-note" id="count"></span>';
-    giverny.insertBefore(filter, giverny.querySelector('.work-grid'));
-
-    const hide = document.getElementById('hide-sold');
-    const count = document.getElementById('count');
-    const works = [...document.querySelectorAll('.work')];
-
-    function update() {
-      let n = 0;
-      works.forEach(w => {
-        const hidden = hide.checked && w.dataset.status === 'sold';
-        w.hidden = hidden;
-        if (!hidden) n++;
-      });
-      count.textContent = n + ' œuvres affichées';
-    }
-
-    hide.addEventListener('change', update);
-    update();
-  }
-
   // 3. Lightbox (visionneuse plein écran, présente uniquement sur oeuvres.html)
   const box = document.getElementById('lightbox');
   if (box) {
